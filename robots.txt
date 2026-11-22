@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://denislange83-rgb.github.io/lumina-energy/sitemap.xml
